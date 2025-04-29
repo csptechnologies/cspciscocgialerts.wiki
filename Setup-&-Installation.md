@@ -20,3 +20,11 @@ Must have authentication setup for cisco phones (if you are using a custom confi
 4. Open up the same directory on command prompt (can do by right clicking) and run ``python App.py``
 5. You should now be able to visit the webpage running on ``http://localhost:4570``
 Default username and password is ``admin``
+
+## Linux
+1. Clone the Repository ``git clone https://github.com/csptechnologies/cspfakeinformacast``
+2. Run this command to install the required python modules ``pip3 install flask requests flask_httpauth``
+3. Open the App.py file in a code editor or a text editor and modify the Phone's IP Field and phone password field
+4. Open up the same directory on command prompt (can do by right clicking) and run ``python3 App.py``
+5. You should now be able to visit the webpage running on ``http://localhost:4570``
+Default username and password is ``admin``
