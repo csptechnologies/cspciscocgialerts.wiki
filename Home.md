@@ -7,10 +7,10 @@ CSP Fake Informacast is an open source tool that replicate's SingleWire Informac
 ***
 
 ## Prerequisites
-Python version 3
-Must know the IP of your cisco phones
-Must have the Web UI Enabled on your cisco phone
-Must have authentication setup for cisco phones (if you are using a custom config file, on the authenthicationURL parameter, you can use http://api.csptech.org/cisco.php)
+- Python version 3
+- Must know the IP of your cisco phones
+- Must have the Web UI Enabled on your cisco phone
+- Must have authentication setup for cisco phones (if you are using a custom config file, on the authenthicationURL parameter, you can use http://api.csptech.org/cisco.php)
 
 ***
 ## Windows
